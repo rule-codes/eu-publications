@@ -1,4 +1,4 @@
-# eu
+# eu-publications
 
 Shared root namespace for the legal acts of the European Union.
 
@@ -8,8 +8,8 @@ Licence: AGPL 3.0 only, or the [commercial licence](https://rule.codes/licence),
 
 ## Install
 
-- `.package(url: "https://github.com/rule-codes/eu", branch: "main")`
-- `.product(name: "EU", package: "eu")`
+- `.package(url: "https://github.com/rule-codes/eu-publications", branch: "main")`
+- `.product(name: "EU", package: "eu-publications")`
 
 ## Products
 
